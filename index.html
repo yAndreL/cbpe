@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convenção Batista de Pernambuco</title>
+  <meta name="description" content="Convenção Batista de Pernambuco — servindo às igrejas batistas de Pernambuco em cooperação, comunhão e missão.">
+  <meta name="theme-color" content="#1E6FBF">
+  <link rel="icon" href="assets/logo/cbpe-simbolo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="topo">
+    <div class="header__bar wrap">
+      <a class="brand" href="#topo" aria-label="Convenção Batista de Pernambuco — início">
+        <img src="assets/logo/cbpe-logo.png" alt="Convenção Batista de Pernambuco" width="640" height="225">
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li class="nav__item has-menu">
+            <button class="nav__link" aria-expanded="false" aria-controls="m-conv">A Convenção <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+            <div class="menu" id="m-conv">
+              <a href="#sobre">Quem somos</a>
+              <a href="#sobre">Diretoria</a>
+              <a href="#sobre">Câmaras e conselhos</a>
+              <a href="#sobre">Gerências</a>
+              <a href="#sobre">Associações</a>
+              <a href="#instituicoes">Colégio Americano Batista</a>
+              <a href="#instituicoes">Seminário do Norte</a>
+              <a href="#instituicoes">CBLT – Sítio Silvânia</a>
+              <a href="#sobre">Materiais</a>
+            </div>
+          </li>
+          <li class="nav__item has-menu">
+            <button class="nav__link" aria-expanded="false" aria-controls="m-org">Organizações <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+            <div class="menu" id="m-org">
+              <span class="menu__label">Filiadas</span>
+              <a href="#organizacoes">ODBBPE</a><a href="#organizacoes">AMBEPE</a><a href="#organizacoes">OECBB</a>
+              <a href="#organizacoes">Embaixadores do Rei</a><a href="#organizacoes">Mensageiras do Rei</a>
+              <span class="menu__label">Auxiliares</span>
+              <a href="#organizacoes">OPBB-PE</a><a href="#organizacoes">UFMBPE</a><a href="#organizacoes">UMHBPE</a>
+              <a href="#organizacoes">JUBAPE</a><a href="#organizacoes">AEPBPE</a><a href="#organizacoes">Diáconos / Lar Batista do Ancião</a>
+            </div>
+          </li>
+          <li class="nav__item has-menu">
+            <button class="nav__link" aria-expanded="false" aria-controls="m-igr">Nossas igrejas <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+            <div class="menu" id="m-igr">
+              <a href="#igrejas">Uma igreja perto de mim</a>
+              <a href="#igrejas">Filiação</a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="#agenda">Agenda</a></li>
+          <li class="nav__item has-menu">
+            <button class="nav__link" aria-expanded="false" aria-controls="m-trn">Transparência <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+            <div class="menu" id="m-trn">
+              <a href="#rodape">Orçamento</a><a href="#rodape">Despesas</a><a href="#rodape">Receitas</a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="#cursos">Cursos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#rodape">Fale conosco</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="abrir-busca" aria-label="Buscar no site">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="link-quiet" href="#rodape">Acessar</a>
+        <a class="pill pill--solid" href="#doacoes">Doações</a>
+        <button class="icon-btn burger" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gaveta mobile -->
+  <div class="drawer" id="gaveta" hidden>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer__head">
+        <img src="assets/logo/cbpe-logo.png" alt="Convenção Batista de Pernambuco" class="drawer__logo">
+        <button class="icon-btn" id="fechar-menu" aria-label="Fechar menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body" id="drawer-nav"></div>
+      <div class="drawer__foot">
+        <a class="pill pill--solid pill--block" href="#doacoes">Fazer uma doação</a>
+        <a class="pill pill--ghost pill--block" href="#igrejas">Encontrar uma igreja</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Busca -->
+  <div class="search" id="busca" hidden>
+    <div class="search__box" role="dialog" aria-modal="true" aria-label="Buscar no site">
+      <label class="search__field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="busca-input" type="search" placeholder="Buscar: agenda, plano cooperativo, igrejas…" autocomplete="off">
+        <kbd>Esc</kbd>
+      </label>
+      <ul class="search__results" id="busca-res"></ul>
+    </div>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO (quebra-cabeça) ============ -->
+    <section class="hero wrap" aria-labelledby="hero-titulo">
+      <div class="hero__panel">
+        <figure class="hero__media media" data-label="Foto principal — culto ou assembleia">
+          <img src="https://i.pinimg.com/originals/02/80/00/02800030a0657f1580dd6088c3eb9f2b.jpg" referrerpolicy="no-referrer" alt="Igreja reunida em culto" fetchpriority="high">
+        </figure>
+
+        <div class="hero__copy">
+          <p class="hero__kicker"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Servindo às igrejas</p>
+          <h1 id="hero-titulo" class="hero__title">
+            <span class="reveal-line">Igrejas batistas</span>
+            <span class="reveal-line">de Pernambuco,</span>
+            <span class="reveal-line hero__title-strong">juntas na missão.</span>
+          </h1>
+          <div class="hero__row">
+            <a class="hero__thumb media" href="#fotos" data-label="Assembleia" aria-label="Ver fotos da 126ª Assembleia Anual">
+              <img src="https://i.pinimg.com/originals/16/3e/bd/163ebd86c6f904df385191a5dbabaaf2.jpg" referrerpolicy="no-referrer" alt="">
+            </a>
+            <div class="hero__text">
+              <p>Cooperação, comunhão e aperfeiçoamento para que cada igreja local cumpra a Grande Comissão.</p>
+              <div class="hero__ctas">
+                <a class="pill pill--ghost" href="#igrejas">Encontre uma igreja</a>
+                <a class="pill pill--ghost" href="#plano">Plano Cooperativo</a>
+                <a class="round-btn" href="#sobre" aria-label="Conheça a Convenção">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="hero__badge" href="#agenda" aria-label="Próximo evento: Dia da Bíblia, 13 de dezembro">
+          <svg class="hero__badge-shape" viewBox="0 0 360 260" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+            <defs>
+              <pattern id="azulejo" width="40" height="40" patternUnits="userSpaceOnUse">
+                <rect width="40" height="40" fill="#1E6FBF"/>
+                <g fill="#ffffff" fill-opacity=".22" transform="scale(.5)">
+                  <path d="M0 0h18a18 18 0 0 1-18 18zM80 0v18a18 18 0 0 1-18-18zM0 80v-18a18 18 0 0 1 18 18zM80 80h-18a18 18 0 0 1 18-18z"/>
+                  <path d="M40 18c5 8 5 14 0 22c-5-8-5-14 0-22zM40 62c5-8 5-14 0-22c-5 8-5 14 0 22zM18 40c8-5 14-5 22 0c-8 5-14 5-22 0zM62 40c-8-5-14-5-22 0c8 5 14 5 22 0z"/>
+                  <circle cx="40" cy="40" r="4"/>
+                </g>
+              </pattern>
+            </defs>
+            <path class="notch" d="M12 272V136L150 12H372V272Z"/>
+            <path class="card" d="M32 272V146L158 34H372V272Z" fill="url(#azulejo)" stroke="url(#azulejo)"/>
+          </svg>
+          <span class="hero__badge-text">
+            <small>Próximo evento</small>
+            <strong>Dia da Bíblia</strong>
+            <span>13 de dezembro</span>
+          </span>
+          <span class="hero__badge-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ACESSO RÁPIDO ============ -->
+    <section class="quick wrap" aria-label="Acesso rápido">
+      <a class="qcard qcard--plano" href="#plano" data-reveal>
+        <span class="qcard__tile" aria-hidden="true"></span>
+        <span class="qcard__eyebrow">Contribua</span>
+        <h2 class="qcard__title">Plano Cooperativo e contribuições</h2>
+        <p>É por meio dele que as igrejas sustentam juntas missões, educação e o serviço da Convenção.</p>
+        <span class="qcard__go">Como contribuir <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="qcard qcard--img" href="#igrejas" data-reveal>
+        <span class="media qcard__media" data-label="Fachada de igreja"><img src="https://i.pinimg.com/originals/0e/ed/1c/0eed1c4c640dfde5a5ed720bc02aa6ad.jpg" referrerpolicy="no-referrer" alt="" loading="lazy"></span>
+        <span class="qcard__shade" aria-hidden="true"></span>
+        <span class="qcard__eyebrow">Nossas igrejas</span>
+        <h2 class="qcard__title">Encontre uma igreja perto de você</h2>
+        <span class="qcard__go">Buscar por cidade <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="qcard qcard--img" href="#fotos" data-reveal>
+        <span class="media qcard__media" data-label="Plenária da assembleia"><img src="https://i.pinimg.com/originals/80/bf/af/80bfafef43a6fd58008daa00610b9234.jpg" referrerpolicy="no-referrer" alt="" loading="lazy"></span>
+        <span class="qcard__shade" aria-hidden="true"></span>
+        <span class="qcard__eyebrow">Galeria</span>
+        <h2 class="qcard__title">Fotos da 126ª Assembleia Anual</h2>
+        <span class="qcard__go">Ver fotos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="about wrap" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="about__intro" data-reveal>
+        <p class="eyebrow">Quem somos</p>
+        <h2 id="sobre-titulo" class="h2">A Convenção Batista de Pernambuco</h2>
+        <div class="about__cols">
+          <p>Somos uma organização de natureza religiosa, sem fins econômicos, formada por igrejas evangélicas batistas que vivem uma relação de cooperação. As igrejas filiadas têm a Bíblia como única regra de fé e prática e mantêm fidelidade à Declaração Doutrinária da Convenção Batista Brasileira.</p>
+          <p>Pelo Plano Cooperativo, cada igreja participa para que a Convenção cumpra suas finalidades — sempre reconhecendo a autonomia da igreja local. Em maio de 2026, as igrejas se reuniram na 126ª Assembleia Anual, no Seminário Teológico Batista do Norte do Brasil, no Recife.</p>
+        </div>
+      </div>
+
+      <div class="tabs" data-reveal>
+        <div class="tabs__list" role="tablist" aria-label="Sobre a CBPE">
+          <button role="tab" id="t-1" aria-controls="p-1" aria-selected="true" class="tab">O que fazemos</button>
+          <button role="tab" id="t-2" aria-controls="p-2" aria-selected="false" class="tab" tabindex="-1">Nossa história</button>
+          <button role="tab" id="t-3" aria-controls="p-3" aria-selected="false" class="tab" tabindex="-1">Visão e missão</button>
+          <span class="tabs__ink" aria-hidden="true"></span>
+        </div>
+
+        <div class="tabs__stage">
+          <div class="tabs__media">
+            <figure class="media clip" data-tab-img="1" data-label="Missões estaduais"><img src="https://i.pinimg.com/originals/d2/12/02/d212022a936352fa86f7e338e1c81cc0.jpg" referrerpolicy="no-referrer" alt="Equipe missionária em ação" loading="lazy"></figure>
+            <figure class="media clip" data-tab-img="2" data-label="Acervo histórico"><img src="https://i.pinimg.com/originals/6b/18/ef/6b18ef327e7293da6f69dc89651b55b0.jpg" referrerpolicy="no-referrer" alt="Foto histórica de uma assembleia batista" loading="lazy"></figure>
+            <figure class="media clip" data-tab-img="3" data-label="Igreja em culto"><img src="https://i.pinimg.com/originals/67/30/79/673079c4d35af86e6454bc3dbdb9ead2.jpg" referrerpolicy="no-referrer" alt="Congregação reunida" loading="lazy"></figure>
+          </div>
+
+          <div class="tabs__panels">
+            <div role="tabpanel" id="p-1" aria-labelledby="t-1" class="panel">
+              <h3 class="h3">Servimos às igrejas em tudo o que é melhor feito junto.</h3>
+              <p>Pela Área de Missões Estaduais, a CBPE mobiliza igrejas e apoia campos missionários conveniados em todo o estado. Também forma líderes e vocacionados, oferece capacitações e mantém instituições de educação.</p>
+              <ul class="ticks">
+                <li>Missões estaduais e campos conveniados</li>
+                <li>Academia de Líderes, Capacitare e Capacitare EAD</li>
+                <li>Currículo de EBD e Liderança Servidora</li>
+                <li>Seminário do Norte, SEC e Colégio Americano Batista</li>
+              </ul>
+            </div>
+            <div role="tabpanel" id="p-2" aria-labelledby="t-2" class="panel" hidden>
+              <h3 class="h3">Mais de um século de assembleias, todos os anos.</h3>
+              <p>Os batistas organizam igrejas no Recife desde o fim do século XIX, e a Convenção já reuniu 126 assembleias anuais. Ao longo desse caminho vieram o Seminário Teológico Batista do Norte do Brasil, o Colégio Americano Batista e o Centro Batista de Lazer e Treinamento, no Sítio Silvânia.</p>
+              <p class="note">A linha do tempo oficial entra aqui quando a CBPE enviar os marcos históricos.</p>
+            </div>
+            <div role="tabpanel" id="p-3" aria-labelledby="t-3" class="panel" hidden>
+              <h3 class="h3">Visão</h3>
+              <p>Ser relevante às Igrejas Batistas de Pernambuco, promovendo cooperação, comunhão e aperfeiçoamento em todas as suas ações.</p>
+              <h3 class="h3">Missão</h3>
+              <p>Servir com excelência às Igrejas Batistas de Pernambuco.</p>
+              <h3 class="h3">Valores</h3>
+              <ul class="ticks ticks--2">
+                <li>Submissão ao senhorio de Cristo</li>
+                <li>Fidelidade à Bíblia</li>
+                <li>Prática dos princípios batistas</li>
+                <li>Comunhão e cooperação</li>
+                <li>Serviço às igrejas e à sociedade</li>
+                <li>Cumprimento da Grande Comissão</li>
+                <li>Educação cristã</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NÚMEROS ============ -->
+    <section class="numbers" aria-label="A CBPE em números">
+      <div class="wrap numbers__grid">
+        <div class="num" data-reveal><strong data-count="126">126</strong><span>assembleias anuais realizadas</span></div>
+        <div class="num" data-reveal><strong data-count="135">135</strong><span>campos missionários conveniados</span></div>
+        <div class="num" data-reveal><strong data-count="11">11</strong><span>organizações filiadas e auxiliares</span></div>
+        <div class="num" data-reveal><strong data-count="4">4</strong><span>instituições de educação e treinamento</span></div>
+      </div>
+    </section>
+
+    <!-- ============ CLIP-PATH REVEAL — FOTOS ============ -->
+    <section class="unveil" id="fotos" aria-labelledby="fotos-titulo">
+      <div class="unveil__sticky">
+        <figure class="unveil__img media" data-label="Foto panorâmica da 126ª Assembleia">
+          <img src="https://i.pinimg.com/originals/c1/23/22/c1232214b9975e88cbf53fafa6522a41.jpg" referrerpolicy="no-referrer" alt="Plenária da 126ª Assembleia Anual" loading="lazy">
+        </figure>
+        <div class="unveil__caption">
+          <p class="eyebrow eyebrow--light">14 a 16 de maio de 2026 · Recife</p>
+          <h2 id="fotos-titulo" class="unveil__title">126ª Assembleia Anual</h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery wrap" aria-label="Galeria de fotos">
+      <div class="gallery__head">
+        <p class="muted">Momentos da assembleia, dos cultos e das organizações.</p>
+        <div class="gallery__nav">
+          <button class="round-btn round-btn--line" data-gal="-1" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="round-btn round-btn--line" data-gal="1" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="gallery__track" id="galeria" tabindex="0" aria-label="Fotos, role para os lados"></div>
+    </section>
+
+    <!-- ============ ENCONTRE UMA IGREJA ============ -->
+    <section class="finder wrap" id="igrejas" aria-labelledby="igrejas-titulo">
+      <div class="finder__side" data-reveal>
+        <p class="eyebrow">Nossas igrejas</p>
+        <h2 id="igrejas-titulo" class="h2">Encontre uma igreja perto de você</h2>
+        <p>Busque pela cidade ou pelo bairro, ou filtre por região do estado.</p>
+        <label class="field">
+          <span class="sr">Cidade, bairro ou nome da igreja</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          <input id="igreja-busca" type="search" placeholder="Ex.: Caruaru, Boa Viagem…" autocomplete="off">
+        </label>
+        <div class="chips" id="regioes" role="group" aria-label="Filtrar por região"></div>
+        <p class="note">Lista de exemplo: será ligada ao cadastro oficial de igrejas da CBPE.</p>
+        <a class="pill pill--ghost" href="#rodape">Quero filiar minha igreja</a>
+      </div>
+      <div class="finder__results" data-reveal>
+        <p class="finder__count" id="igreja-total" aria-live="polite"></p>
+        <ul class="church-list" id="igreja-lista"></ul>
+      </div>
+    </section>
+
+    <!-- ============ PALAVRA ============ -->
+    <section class="word" aria-labelledby="palavra-titulo">
+      <div class="wrap word__grid">
+        <div class="word__mark" aria-hidden="true"><img src="assets/logo/cbpe-simbolo.png" alt=""></div>
+        <div data-reveal>
+          <p class="eyebrow">Palavra da Presidência</p>
+          <h2 id="palavra-titulo" class="word__quote">“Vão e façam discípulos de todas as nações.”</h2>
+          <p class="word__ref">Mateus 28.19</p>
+          <p class="word__body">Espaço para a mensagem da Presidência da CBPE às igrejas — texto a ser enviado pela Convenção.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AGENDA + NOTÍCIAS ============ -->
+    <section class="agenda wrap" id="agenda" aria-labelledby="agenda-titulo">
+      <div class="agenda__col" data-reveal>
+        <div class="section-head">
+          <h2 id="agenda-titulo" class="h2">Agenda</h2>
+          <a class="link-arrow" href="#agenda">Agenda completa</a>
+        </div>
+        <ol class="events" id="eventos"></ol>
+      </div>
+      <div class="news" data-reveal>
+        <div class="section-head">
+          <h2 class="h2">Notícias</h2>
+          <a class="link-arrow" href="#agenda">Todas as notícias</a>
+        </div>
+        <div class="news__list" id="noticias"></div>
+      </div>
+    </section>
+
+    <!-- ============ ORGANIZAÇÕES E INSTITUIÇÕES ============ -->
+    <section class="orgs wrap" id="organizacoes" aria-labelledby="org-titulo">
+      <div class="section-head" data-reveal>
+        <h2 id="org-titulo" class="h2">Organizações e instituições</h2>
+      </div>
+      <div class="orgs__grid" data-reveal>
+        <div class="orgs__group">
+          <h3 class="orgs__label">Filiadas</h3>
+          <ul class="org-chips"><li>ODBBPE</li><li>AMBEPE</li><li>OECBB</li><li>Embaixadores do Rei</li><li>Mensageiras do Rei</li></ul>
+        </div>
+        <div class="orgs__group">
+          <h3 class="orgs__label">Auxiliares</h3>
+          <ul class="org-chips"><li>OPBB-PE</li><li>UFMBPE</li><li>UMHBPE</li><li>JUBAPE</li><li>AEPBPE</li><li>Diáconos / Lar Batista do Ancião</li></ul>
+        </div>
+      </div>
+      <div class="inst" id="instituicoes">
+        <a class="inst__card" href="#instituicoes" data-reveal><span class="inst__n">Educação</span><strong>Seminário Teológico Batista do Norte do Brasil</strong></a>
+        <a class="inst__card" href="#instituicoes" data-reveal><span class="inst__n">Educação</span><strong>Colégio Americano Batista</strong></a>
+        <a class="inst__card" href="#cursos" id="cursos" data-reveal><span class="inst__n">Formação</span><strong>SEC — Cursos e capacitações</strong></a>
+        <a class="inst__card" href="#instituicoes" data-reveal><span class="inst__n">Lazer e treinamento</span><strong>CBLT — Sítio Silvânia</strong></a>
+      </div>
+    </section>
+
+    <!-- ============ DOAÇÃO / PLANO COOPERATIVO ============ -->
+    <section class="give" id="plano" aria-labelledby="plano-titulo">
+      <div class="wrap give__inner" id="doacoes">
+        <div class="give__text" data-reveal>
+          <h2 id="plano-titulo" class="h2 h2--light">Plano Cooperativo: cada igreja faz parte do todo.</h2>
+          <p>As contribuições das igrejas sustentam missões estaduais, formação de líderes e o serviço da Convenção a todas as igrejas batistas de Pernambuco.</p>
+          <div class="give__ctas">
+            <a class="pill pill--sun" href="#rodape">Quero contribuir</a>
+            <a class="pill pill--onblue" href="#rodape">Portal da Transparência</a>
+          </div>
+        </div>
+        <ul class="give__list" data-reveal>
+          <li><strong>Missões</strong><span>Campos missionários em todo o estado</span></li>
+          <li><strong>Educação</strong><span>Seminário, colégio e capacitações</span></li>
+          <li><strong>Serviço</strong><span>Apoio jurídico, administrativo e pastoral às igrejas</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer" id="rodape">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo/cbpe-logo-branco.png" alt="Convenção Batista de Pernambuco" width="640" height="225">
+        <p>Servindo às igrejas batistas de Pernambuco.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/cbpe360" aria-label="Instagram @cbpe360"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" class="fill"/></svg></a>
+          <a href="https://web.facebook.com/profile.php?id=61581722442567" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.4h2.5V21H14v-6.6h2.4L17 11h-3V9.2c0-.4.3-.7.7-.7z" class="fill"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__h">A Convenção</h3>
+        <ul class="footer__links"><li><a href="#sobre">Quem somos</a></li><li><a href="#sobre">Diretoria</a></li><li><a href="#organizacoes">Organizações</a></li><li><a href="#instituicoes">Instituições</a></li><li><a href="#sobre">Materiais</a></li></ul>
+      </div>
+      <div>
+        <h3 class="footer__h">Para as igrejas</h3>
+        <ul class="footer__links"><li><a href="#igrejas">Uma igreja perto de mim</a></li><li><a href="#igrejas">Filiação</a></li><li><a href="#plano">Plano Cooperativo</a></li><li><a href="#cursos">Cursos e capacitações</a></li><li><a href="#rodape">Portal da Transparência</a></li></ul>
+      </div>
+      <div>
+        <h3 class="footer__h">Fale conosco</h3>
+        <ul class="footer__links footer__contact">
+          <li>Rua Dom Bosco, 1308 – Boa Vista<br>Recife/PE · CEP 50070-070</li>
+          <li><a href="tel:+558134591381">(81) 3459-1381</a></li>
+          <li><a href="mailto:contato@cbpe.org.br">contato@cbpe.org.br</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>
+      <p>© 2026 Convenção Batista de Pernambuco</p>
+      <p><a href="#rodape">Termos de uso</a> · <a href="#rodape">Privacidade</a> · <a href="#rodape">Cookies</a></p>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/5581997230024" aria-label="Conversar pelo WhatsApp (81) 99723-0024">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
