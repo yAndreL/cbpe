@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>document.documentElement.classList.add('js');try{var pd=new URLSearchParams(location.search).get('padrao');if(pd==='faixas')document.documentElement.dataset.pattern='faixas'}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -153,6 +153,15 @@
                   <path d="M0 0h18a18 18 0 0 1-18 18zM80 0v18a18 18 0 0 1-18-18zM0 80v-18a18 18 0 0 1 18 18zM80 80h-18a18 18 0 0 1 18-18z"/>
                   <path d="M40 18c5 8 5 14 0 22c-5-8-5-14 0-22zM40 62c5-8 5-14 0-22c-5 8-5 14 0 22zM18 40c8-5 14-5 22 0c-8 5-14 5-22 0zM62 40c-8-5-14-5-22 0c8 5 14 5 22 0z"/>
                   <circle cx="40" cy="40" r="4"/>
+                </g>
+              </pattern>
+              <pattern id="faixas" width="60" height="48" patternUnits="userSpaceOnUse">
+                <rect width="60" height="48" fill="#1E6FBF"/>
+                <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7" opacity=".28" transform="scale(.5)">
+                  <path d="M17 20 Q30 12 43 20"/><path d="M9 33 Q30 21 51 33"/><path d="M5 46 Q30 31 55 46"/>
+                  <g transform="translate(60 48)"><path d="M17 20 Q30 12 43 20"/><path d="M9 33 Q30 21 51 33"/><path d="M5 46 Q30 31 55 46"/></g>
+                  <g transform="translate(-60 48)"><path d="M17 20 Q30 12 43 20"/><path d="M9 33 Q30 21 51 33"/><path d="M5 46 Q30 31 55 46"/></g>
+                  <g transform="translate(60 -48)"><path d="M17 20 Q30 12 43 20"/><path d="M9 33 Q30 21 51 33"/><path d="M5 46 Q30 31 55 46"/></g>
                 </g>
               </pattern>
             </defs>
